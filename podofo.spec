@@ -1,11 +1,11 @@
-%define major 4
+%define major 5
 %define oldlibname %mklibname %{name} 0.9.7
 %define libname %mklibname %{name}
 %define devname %mklibname %{name} -d
 
 Summary:	Tools and libraries to work with the PDF file format
 Name:		podofo
-Version:	1.1.2
+Version:	1.1.3
 Release:	1
 Group:		Publishing
 License:	GPL and LGPL
